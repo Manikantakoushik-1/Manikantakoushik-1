@@ -1,85 +1,75 @@
 # Hi, I'm Manikanta Koushik
 
-**Applied AI | Machine Learning | Data Science | Software Engineering**
+**Final-year CSE (Data Science) undergraduate | Applied AI & Software Engineering**
 
-I am a final-year Computer Science and Engineering (Data Science) undergraduate at Sreenidhi Institute of Science and Technology, Hyderabad, with research internship experience at the Language Technologies Research Centre (LTRC), IIIT Hyderabad.
+I study at Sreenidhi Institute of Science and Technology, Hyderabad, and have speech research internship experience at the Language Technologies Research Centre (LTRC), IIIT Hyderabad.
 
-My interests lie at the intersection of machine learning, intelligent software systems, and practical engineering. I enjoy building applications that go beyond model training to include data processing, evaluation, backend architecture, user interfaces, testing, and deployment.
+I build AI-enabled applications with an emphasis on reproducible evaluation, reliable backend systems, and end-to-end deployment.
 
-## Featured Projects
+**Open to entry-level opportunities in AI/ML, Data Science and Software Engineering.**
 
-### StockSense — Retail Intelligence & Demand Forecasting
+## Featured work
 
-A full-stack decision-support platform that transforms historical retail transactions into sales insights, demand forecasts, inventory recommendations, and explainable business actions.
+### [StockSense — Retail Intelligence & Demand Forecasting](https://github.com/Manikantakoushik-1/StockSense)
 
-- Eight implemented modules covering the complete data-to-decision workflow.
-- Random Forest forecasting with chronological evaluation and baseline comparison.
-- Persistent background forecasting jobs, Redis caching, and account-scoped data access.
-- 65 passing backend tests in Linux and successful GitHub Actions verification.
-- Validated ingestion with 16,730 synthetic transaction records.
-- Local Docker deployment with 50.7 ms p95 analytics API latency across 20 sequential requests.
+[![StockSense CI](https://github.com/Manikantakoushik-1/StockSense/actions/workflows/ci.yml/badge.svg)](https://github.com/Manikantakoushik-1/StockSense/actions/workflows/ci.yml)
 
-**Stack:** Python, FastAPI, PostgreSQL, React, TypeScript, Redis, Scikit-learn, Docker, Nginx.
+A full-stack retail decision-support platform that turns transaction CSVs into sales analytics, product-level forecasts, replenishment recommendations and explainable business actions.
 
-[Source Code](https://github.com/Manikantakoushik-1/StockSense) | [v1.0.0 Release](https://github.com/Manikantakoushik-1/StockSense/releases/tag/v1.0.0) | [CI Verification](https://github.com/Manikantakoushik-1/StockSense/actions)
+[![StockSense Business Insights dashboard using synthetic retail data](https://raw.githubusercontent.com/Manikantakoushik-1/StockSense/main/docs/screenshots/business-insights.png)](https://github.com/Manikantakoushik-1/StockSense)
 
-### ThinkTwice — Self-Reflecting LLM Agent
+| Implementation | Verification |
+| --- | --- |
+| 8 modules, from ingestion to deployment | 65 backend tests passed in Linux |
+| Random Forest with chronological holdout and seasonal-naive baseline | Successful GitHub-hosted backend, frontend and Docker/browser integration checks |
+| PostgreSQL job queue, Redis forecast cache and owner-scoped authorization | Ingestion validated with 16,730 synthetic transaction rows |
+| Docker Compose and Nginx local release | 50.7 ms p95 analytics API latency |
 
-An experimental reasoning workflow inspired by the Reflexion architecture, comparing single-pass LLM inference against iterative evaluation, reflection, and retry.
+*Latency was measured over 20 sequential requests on a local Docker deployment; it is not a concurrent-load benchmark. Demo datasets are synthetic.*
 
-- Configurable reasoning and retry workflow.
-- Baseline-versus-reflection comparisons.
-- Batch evaluation and task-level result logging.
-- Interactive Streamlit dashboard.
+**Stack:** Python, scikit-learn, FastAPI, PostgreSQL, Redis, React, TypeScript, Docker, Nginx.
+
+[Repository](https://github.com/Manikantakoushik-1/StockSense) · [v1.0.0 release](https://github.com/Manikantakoushik-1/StockSense/releases/tag/v1.0.0) · [Architecture](https://github.com/Manikantakoushik-1/StockSense/blob/main/docs/ARCHITECTURE.md) · [Verified CI run](https://github.com/Manikantakoushik-1/StockSense/actions/runs/46110626584)
+
+### [ThinkTwice — LLM Evaluation & Reflection](https://github.com/Manikantakoushik-1/ThinkTwice)
+
+A Reflexion-inspired prototype that compares single-pass LLM inference with a bounded attempt, evaluate, reflect and retry loop.
+
+- Configurable retries, task-level evaluation and reflection memory.
+- Batch comparison runner, JSON result logging and an interactive Streamlit dashboard.
 
 **Stack:** Python, LLM APIs, Streamlit, Plotly.
 
-[Source Code](https://github.com/Manikantakoushik-1/ThinkTwice)
+[Source code and demonstration](https://github.com/Manikantakoushik-1/ThinkTwice)
 
-### VaidyaAI — Multilingual Healthcare Assistant Prototype
+### [VaidyaAI — Multilingual Voice Interface Prototype](https://github.com/Manikantakoushik-1/Vaidya_AI)
 
-An experimental voice-first healthcare information assistant exploring multilingual interaction, speech interfaces, emergency intent detection, and location-based hospital discovery.
+An exploratory healthcare information interface for Telugu, Hindi and English, investigating speech interaction, emergency-intent handling and hospital discovery. A prototype, not a clinically validated medical system or a substitute for professional care.
 
-This project is a research and engineering prototype, not a clinically validated medical system.
+**Stack:** Python, FastAPI, Next.js, TypeScript, Web Speech API.
 
-**Stack:** Python, FastAPI, TypeScript, Next.js, Speech APIs, Gemini.
+[Source code](https://github.com/Manikantakoushik-1/Vaidya_AI)
 
-[Source Code](https://github.com/Manikantakoushik-1/Vaidya_AI)
-
-## Research Experience
+## Research experience
 
 **Speech Processing Research Intern — LTRC, IIIT Hyderabad**
 
-- Multilingual speech data annotation and corpus preparation.
-- Phoneme-level transcription and prosody labelling.
-- Indian-language speech processing and annotation quality validation.
+- Multilingual speech annotation and corpus preparation for Indian languages.
+- Phoneme-level transcription, prosody labelling and annotation consistency checks.
 
-## Technical Skills
+## Technical skills
 
-| Domain | Technologies |
-|---|---|
+| Area | Technologies |
+| --- | --- |
 | Programming | Python, SQL, Java, C++ |
-| Machine Learning | Scikit-learn, PyTorch, NumPy, Pandas |
-| Applied AI | LLM APIs, model evaluation, speech processing |
-| Backend | FastAPI, REST APIs, SQLAlchemy |
+| ML & data | scikit-learn, pandas, NumPy, PyTorch |
+| Applied AI | LLM APIs, evaluation, multilingual speech processing |
+| Backend & databases | FastAPI, REST APIs, SQLAlchemy, PostgreSQL, Redis |
 | Frontend | React, TypeScript, Streamlit |
-| Databases | PostgreSQL, Redis |
-| DevOps | Docker, Nginx, GitHub Actions |
-| Testing | Pytest, API integration testing |
-| Developer Tools | Git, GitHub, VS Code, Jupyter |
+| Engineering & testing | Git, Docker, Nginx, pytest, GitHub Actions |
 
-## Areas of Interest
+## Focus
 
-- Applied Machine Learning and AI Engineering
-- Large Language Models and Agentic Systems
-- Speech Processing and Multilingual AI
-- Data Engineering and Predictive Analytics
-- Backend Architecture and System Design
+Applied machine learning, LLM evaluation, multilingual speech systems, data engineering and backend architecture.
 
-## Currently
-
-- Strengthening machine learning fundamentals and experimental evaluation.
-- Developing reliable, testable AI-enabled applications.
-- Exploring entry-level opportunities in AI/ML, Data Science, and Software Engineering.
-
-I value reproducible experiments, explainable results, clean architecture, and honest evaluation over unsupported performance claims.
+[Browse my repositories](https://github.com/Manikantakoushik-1?tab=repositories)
